@@ -6702,6 +6702,12 @@
   "title": "Small World"
  },
  {
+  "bgg": 5432,
+  "slug": "snakesladders",
+  "status": "beta",
+  "title": "Snakes Ladders: Extreme Jungle Edition"
+ },
+ {
   "bgg": 400943,
   "slug": "sneferu",
   "status": "beta",
@@ -7350,6 +7356,12 @@
   "title": "The Crew: Mission Deep Sea"
  },
  {
+  "bgg": 462192,
+  "slug": "thecrewjourneyendearth",
+  "status": "beta",
+  "title": "The Crew: Journey to the Ends of the Earth"
+ },
+ {
   "bgg": 85250,
   "slug": "thedwarfking",
   "status": "public",
@@ -7486,6 +7498,12 @@
   "slug": "theshipwreckarcana",
   "status": "public",
   "title": "The Shipwreck Arcana"
+ },
+ {
+  "bgg": 481494,
+  "slug": "thestampgarden",
+  "status": "beta",
+  "title": "The Stamp Garden"
  },
  {
   "bgg": 400859,
