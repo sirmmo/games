@@ -836,7 +836,7 @@
  {
   "bgg": 28720,
   "slug": "brasslancashire",
-  "status": "beta",
+  "status": "public",
   "title": "Brass: Lancashire"
  },
  {
@@ -1480,6 +1480,12 @@
   "slug": "coloretto",
   "status": "public",
   "title": "Coloretto"
+ },
+ {
+  "bgg": 478150,
+  "slug": "colorfield",
+  "status": "beta",
+  "title": "Colorfield"
  },
  {
   "bgg": 378010,
