@@ -2292,6 +2292,12 @@
   "title": "Electrify"
  },
  {
+  "bgg": 431344,
+  "slug": "elenco",
+  "status": "beta",
+  "title": "Elenco"
+ },
+ {
   "bgg": 10,
   "slug": "elfenland",
   "status": "public",
@@ -2374,6 +2380,12 @@
   "slug": "euchre",
   "status": "public",
   "title": "Euchre"
+ },
+ {
+  "bgg": 463630,
+  "slug": "evenglow",
+  "status": "beta",
+  "title": "Evenglow"
  },
  {
   "bgg": 363307,
@@ -7242,6 +7254,12 @@
   "title": "Tapestry"
  },
  {
+  "bgg": 404936,
+  "slug": "tapfour",
+  "status": "beta",
+  "title": "Tap 4e"
+ },
+ {
   "bgg": 118048,
   "slug": "targi",
   "status": "public",
@@ -7870,6 +7888,12 @@
   "slug": "trickoftherails",
   "status": "public",
   "title": "Trick of the Rails"
+ },
+ {
+  "bgg": 436394,
+  "slug": "trickstergods",
+  "status": "beta",
+  "title": "Trickster Gods"
  },
  {
   "bgg": 447378,
@@ -8554,6 +8578,12 @@
   "slug": "zooloretto",
   "status": "beta",
   "title": "Zooloretto"
+ },
+ {
+  "bgg": 117942,
+  "slug": "zoolorettodice",
+  "status": "beta",
+  "title": "Zooloretto: The Dice Game"
  },
  {
   "bgg": 338467,
