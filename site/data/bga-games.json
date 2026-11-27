@@ -120,6 +120,12 @@
   "title": "Alchemists"
  },
  {
+  "bgg": 455314,
+  "slug": "alchimix",
+  "status": "beta",
+  "title": "Alchimix"
+ },
+ {
   "bgg": 6249,
   "slug": "alhambra",
   "status": "public",
@@ -1892,7 +1898,7 @@
  {
   "bgg": 384152,
   "slug": "dicepyramid",
-  "status": "beta",
+  "status": "public",
   "title": "Dice Pyramid"
  },
  {
@@ -2876,7 +2882,7 @@
  {
   "bgg": 466239,
   "slug": "fugu",
-  "status": "beta",
+  "status": "public",
   "title": "Fugu"
  },
  {
@@ -5534,7 +5540,7 @@
  {
   "bgg": 474310,
   "slug": "pilipiliextraspicy",
-  "status": "beta",
+  "status": "public",
   "title": "PiliPiliExtraSpicy"
  },
  {
@@ -7526,7 +7532,7 @@
  {
   "bgg": 481494,
   "slug": "thestampgarden",
-  "status": "beta",
+  "status": "public",
   "title": "The Stamp Garden"
  },
  {
