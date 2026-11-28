@@ -816,6 +816,12 @@
   "title": "Boreal"
  },
  {
+  "bgg": 448116,
+  "slug": "borealisarcticexpeditions",
+  "status": "beta",
+  "title": "Borealis: Arctic Expeditions"
+ },
+ {
   "bgg": 285892,
   "slug": "bossquest",
   "status": "public",
@@ -832,6 +838,12 @@
   "slug": "botanik",
   "status": "beta",
   "title": "Botanik"
+ },
+ {
+  "bgg": 413364,
+  "slug": "bottleimp",
+  "status": "beta",
+  "title": "Bottle Imp"
  },
  {
   "bgg": 411872,
@@ -1608,6 +1620,12 @@
   "title": "Coupell"
  },
  {
+  "bgg": 402283,
+  "slug": "courtisans",
+  "status": "beta",
+  "title": "Courtisans"
+ },
+ {
   "bgg": 121193,
   "slug": "coveryourassets",
   "status": "public",
@@ -2262,6 +2280,12 @@
   "title": "Egocentric World"
  },
  {
+  "bgg": 381671,
+  "slug": "eighteenroyalgorgerailsoffremont",
+  "status": "beta",
+  "title": "18RoyalGorge: The Rails of Fremont County and the Royal Gorge Wars"
+ },
+ {
   "bgg": 54321,
   "slug": "eightmastersrevenge",
   "status": "public",
@@ -2458,6 +2482,12 @@
   "slug": "expressions",
   "status": "beta",
   "title": "Expressions"
+ },
+ {
+  "bgg": 183284,
+  "slug": "factoryfunner",
+  "status": "beta",
+  "title": "Factory Funner"
  },
  {
   "bgg": 337178,
@@ -3216,6 +3246,12 @@
   "title": "Great Western Trail"
  },
  {
+  "bgg": 471861,
+  "slug": "greetingsfromearth",
+  "status": "beta",
+  "title": "Greetings from Earth"
+ },
+ {
   "bgg": 462605,
   "slug": "gretchensgarden",
   "status": "beta",
@@ -3580,6 +3616,12 @@
   "slug": "imtheboss",
   "status": "beta",
   "title": "I'm The Boss"
+ },
+ {
+  "bgg": 455763,
+  "slug": "inanutshell",
+  "status": "beta",
+  "title": "In a Nutshell"
  },
  {
   "bgg": 37759,
@@ -4656,6 +4698,12 @@
   "title": "Minhwatu"
  },
  {
+  "bgg": 458770,
+  "slug": "minikincity",
+  "status": "beta",
+  "title": "Minikin City"
+ },
+ {
   "bgg": 311715,
   "slug": "minirogue",
   "status": "public",
@@ -4902,6 +4950,12 @@
   "title": "Nautilus"
  },
  {
+  "bgg": 419473,
+  "slug": "necklace",
+  "status": "beta",
+  "title": "Necklace"
+ },
+ {
   "bgg": 381248,
   "slug": "nemesisretaliation",
   "status": "public",
@@ -4998,10 +5052,22 @@
   "title": "Nidavellir"
  },
  {
+  "bgg": 457412,
+  "slug": "nightatthezoo",
+  "status": "beta",
+  "title": "Night At The Zoo"
+ },
+ {
   "bgg": 361850,
   "slug": "nimalia",
   "status": "public",
   "title": "Nimalia"
+ },
+ {
+  "bgg": 427900,
+  "slug": "nine",
+  "status": "beta",
+  "title": "Nine"
  },
  {
   "bgg": 3886,
@@ -6016,6 +6082,12 @@
   "slug": "rauha",
   "status": "public",
   "title": "Rauha"
+ },
+ {
+  "bgg": 381249,
+  "slug": "rebelprincess",
+  "status": "beta",
+  "title": "Rebel Princess"
  },
  {
   "bgg": 457724,
@@ -7224,6 +7296,12 @@
   "title": "Tamago Dorobou"
  },
  {
+  "bgg": 6492,
+  "slug": "tanbo",
+  "status": "beta",
+  "title": "Tanbo"
+ },
+ {
   "bgg": 355739,
   "slug": "tanghulu",
   "status": "public",
@@ -7912,6 +7990,12 @@
   "slug": "trike",
   "status": "public",
   "title": "Trike"
+ },
+ {
+  "bgg": 436931,
+  "slug": "trinkettrove",
+  "status": "beta",
+  "title": "Trinket Trove"
  },
  {
   "bgg": 352515,
