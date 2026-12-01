@@ -2804,7 +2804,7 @@
  {
   "bgg": 404233,
   "slug": "forks",
-  "status": "beta",
+  "status": "public",
   "title": "Forks: 2nd Edition"
  },
  {
@@ -7168,12 +7168,6 @@
   "slug": "sunrisesunset",
   "status": "beta",
   "title": "Sunrise Sunset"
- },
- {
-  "bgg": 418036,
-  "slug": "super",
-  "status": "public",
-  "title": "SUPER"
  },
  {
   "bgg": 194517,
