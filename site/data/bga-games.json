@@ -218,7 +218,7 @@
  {
   "bgg": 408236,
   "slug": "apex",
-  "status": "beta",
+  "status": "public",
   "title": "APEX"
  },
  {
@@ -2622,6 +2622,12 @@
   "title": "Fika"
  },
  {
+  "bgg": 463428,
+  "slug": "finalchance",
+  "status": "beta",
+  "title": "Final Chance"
+ },
+ {
   "bgg": 261720,
   "slug": "finca",
   "status": "public",
@@ -5006,7 +5012,7 @@
  {
   "bgg": 464261,
   "slug": "nextstationberlin",
-  "status": "beta",
+  "status": "public",
   "title": "Next Station: Berlin"
  },
  {
@@ -5607,7 +5613,7 @@
   "bgg": 474310,
   "slug": "pilipiliextraspicy",
   "status": "public",
-  "title": "PiliPiliExtraSpicy"
+  "title": "Pili Pili: Extra spicy"
  },
  {
   "bgg": 415054,
@@ -6801,7 +6807,7 @@
   "bgg": 5432,
   "slug": "snakesladders",
   "status": "beta",
-  "title": "Snakes Ladders: Extreme Jungle Edition"
+  "title": "Snakes and Ladders: Extreme Jungle Edition"
  },
  {
   "bgg": 400943,
@@ -7335,7 +7341,7 @@
   "bgg": 404936,
   "slug": "tapfour",
   "status": "beta",
-  "title": "Tap 4e"
+  "title": "Tap 4"
  },
  {
   "bgg": 118048,
@@ -8188,6 +8194,12 @@
   "slug": "unitedsquare",
   "status": "public",
   "title": "United Square"
+ },
+ {
+  "bgg": 454559,
+  "slug": "unmontonropasucia",
+  "status": "beta",
+  "title": "A pile of dirty laundry"
  },
  {
   "bgg": 387248,
