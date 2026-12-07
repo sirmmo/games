@@ -1502,7 +1502,7 @@
  {
   "bgg": 478150,
   "slug": "colorfield",
-  "status": "beta",
+  "status": "public",
   "title": "Colorfield"
  },
  {
@@ -3564,6 +3564,12 @@
   "title": "HUND"
  },
  {
+  "bgg": 477933,
+  "slug": "hundo",
+  "status": "beta",
+  "title": "Hundo"
+ },
+ {
   "bgg": 101723,
   "slug": "hungariantarokk",
   "status": "public",
@@ -3878,7 +3884,7 @@
  {
   "bgg": 374595,
   "slug": "kelp",
-  "status": "beta",
+  "status": "public",
   "title": "Kelp"
  },
  {
