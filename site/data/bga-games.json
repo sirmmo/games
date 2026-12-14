@@ -1044,6 +1044,12 @@
   "title": "Caper: Europe"
  },
  {
+  "bgg": 480309,
+  "slug": "capiboom",
+  "status": "beta",
+  "title": "Capiboom"
+ },
+ {
   "bgg": 393325,
   "slug": "captainflip",
   "status": "public",
@@ -1240,6 +1246,12 @@
   "slug": "challengersbeachcup",
   "status": "public",
   "title": "Challengers! Beach Cup"
+ },
+ {
+  "bgg": 172287,
+  "slug": "championsofmidgard",
+  "status": "beta",
+  "title": "Champions of Midgard"
  },
  {
   "bgg": 374134,
@@ -4440,6 +4452,12 @@
   "title": "Mammalath"
  },
  {
+  "bgg": 421316,
+  "slug": "manateesanctuary",
+  "status": "beta",
+  "title": "Manatee Sanctuary"
+ },
+ {
   "bgg": 264241,
   "slug": "mandala",
   "status": "public",
@@ -4802,7 +4820,7 @@
  {
   "bgg": 448428,
   "slug": "moustache",
-  "status": "beta",
+  "status": "public",
   "title": "Moustache"
  },
  {
@@ -5140,6 +5158,12 @@
   "slug": "norsemen",
   "status": "beta",
   "title": "Norsemen"
+ },
+ {
+  "bgg": 191438,
+  "slug": "northamericanrailways",
+  "status": "beta",
+  "title": "North American Railways"
  },
  {
   "bgg": 71074,
@@ -5778,6 +5802,12 @@
   "title": "Postcards"
  },
  {
+  "bgg": 479722,
+  "slug": "potio",
+  "status": "beta",
+  "title": "Potio"
+ },
+ {
   "bgg": 180974,
   "slug": "potionexplosion",
   "status": "public",
@@ -6094,6 +6124,12 @@
   "slug": "rebelprincess",
   "status": "beta",
   "title": "Rebel Princess"
+ },
+ {
+  "bgg": 466541,
+  "slug": "redlanterns",
+  "status": "beta",
+  "title": "Red Lanterns"
  },
  {
   "bgg": 457724,
