@@ -1394,7 +1394,7 @@
  {
   "bgg": 400602,
   "slug": "civolution",
-  "status": "beta",
+  "status": "public",
   "title": "Civolution"
  },
  {
@@ -2646,6 +2646,12 @@
   "title": "Finity"
  },
  {
+  "bgg": 436932,
+  "slug": "firstclassletters",
+  "status": "beta",
+  "title": "First-Class Letters"
+ },
+ {
   "bgg": 462464,
   "slug": "firstgiants",
   "status": "public",
@@ -3328,6 +3334,12 @@
   "slug": "gyges",
   "status": "public",
   "title": "Gyg\u00e8s"
+ },
+ {
+  "bgg": 472816,
+  "slug": "haati",
+  "status": "beta",
+  "title": "Haati"
  },
  {
   "bgg": 200853,
@@ -6954,6 +6966,12 @@
   "title": "Spades"
  },
  {
+  "bgg": 419125,
+  "slug": "sparks",
+  "status": "beta",
+  "title": "Sparks"
+ },
+ {
   "bgg": 397747,
   "slug": "speculaas",
   "status": "beta",
@@ -7334,7 +7352,7 @@
  {
   "bgg": 6492,
   "slug": "tanbo",
-  "status": "beta",
+  "status": "public",
   "title": "Tanbo"
  },
  {
@@ -8650,6 +8668,12 @@
   "slug": "yokohama",
   "status": "public",
   "title": "Yokohama"
+ },
+ {
+  "bgg": 482183,
+  "slug": "yonkoma",
+  "status": "beta",
+  "title": "Yonkoma"
  },
  {
   "bgg": 361084,
