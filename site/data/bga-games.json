@@ -6486,6 +6486,12 @@
   "title": "Samarkand"
  },
  {
+  "bgg": 470590,
+  "slug": "san",
+  "status": "beta",
+  "title": "SAN"
+ },
+ {
   "bgg": 194655,
   "slug": "santorini",
   "status": "public",
