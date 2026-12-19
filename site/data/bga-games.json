@@ -1518,6 +1518,12 @@
   "title": "Color Flush"
  },
  {
+  "bgg": 460469,
+  "slug": "colorjam",
+  "status": "beta",
+  "title": "Color Jam"
+ },
+ {
   "bgg": 125028,
   "slug": "colorpop",
   "status": "public",
@@ -2020,6 +2026,12 @@
   "slug": "djambi",
   "status": "public",
   "title": "Djambi"
+ },
+ {
+  "bgg": 418122,
+  "slug": "djeser",
+  "status": "beta",
+  "title": "Djeser"
  },
  {
   "bgg": 432456,
@@ -3804,6 +3816,12 @@
   "title": "Journey Horizon"
  },
  {
+  "bgg": 482629,
+  "slug": "jukurpa",
+  "status": "beta",
+  "title": "JUKURPA"
+ },
+ {
   "bgg": 205597,
   "slug": "jumpdrive",
   "status": "public",
@@ -4920,6 +4938,12 @@
   "title": "Mythic Battles: Ragnar\u00f6k"
  },
  {
+  "bgg": 447570,
+  "slug": "mythologies",
+  "status": "beta",
+  "title": "Mythologies"
+ },
+ {
   "bgg": 366327,
   "slug": "nachopile",
   "status": "public",
@@ -5726,7 +5750,7 @@
  {
   "bgg": 22950,
   "slug": "playnine",
-  "status": "beta",
+  "status": "public",
   "title": "Play Nine"
  },
  {
@@ -5920,6 +5944,12 @@
   "slug": "quadratacanada",
   "status": "beta",
   "title": "Quadrata Canada"
+ },
+ {
+  "bgg": 483243,
+  "slug": "quadrikids",
+  "status": "beta",
+  "title": "Quadri Kids"
  },
  {
   "bgg": 286295,
@@ -6308,7 +6338,7 @@
  {
   "bgg": 451982,
   "slug": "roadmaster",
-  "status": "beta",
+  "status": "public",
   "title": "Road Master"
  },
  {
@@ -6694,6 +6724,12 @@
   "slug": "sfynx",
   "status": "beta",
   "title": "Sfynx"
+ },
+ {
+  "bgg": 428440,
+  "slug": "shallowsea",
+  "status": "beta",
+  "title": "Shallow Sea"
  },
  {
   "bgg": 259310,
@@ -7434,6 +7470,12 @@
   "title": "TEMBO: Survival on the Savanna"
  },
  {
+  "bgg": 7866,
+  "slug": "tendaysinusa",
+  "status": "beta",
+  "title": "10 Days in the USA"
+ },
+ {
   "bgg": 229853,
   "slug": "teotihuacan",
   "status": "public",
@@ -8044,6 +8086,12 @@
   "slug": "trickykids",
   "status": "beta",
   "title": "Tricky Kids"
+ },
+ {
+  "bgg": 383701,
+  "slug": "trickytimecrisis",
+  "status": "beta",
+  "title": "Tricky Time Crisis"
  },
  {
   "bgg": 307379,
@@ -8714,7 +8762,7 @@
  {
   "bgg": 477446,
   "slug": "zenso",
-  "status": "beta",
+  "status": "public",
   "title": "Zenso"
  },
  {
