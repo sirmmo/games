@@ -3912,6 +3912,12 @@
   "title": "Kani Nari Ebi"
  },
  {
+  "bgg": 371340,
+  "slug": "karakum",
+  "status": "beta",
+  "title": "Karakum"
+ },
+ {
   "bgg": 399806,
   "slug": "karvi",
   "status": "public",
