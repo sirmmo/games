@@ -1014,6 +1014,12 @@
   "title": "Cannonades"
  },
  {
+  "bgg": 35910,
+  "slug": "cannonballcolony",
+  "status": "beta",
+  "title": "Cannonball Colony"
+ },
+ {
   "bgg": 288648,
   "slug": "canosa",
   "status": "public",
@@ -2436,6 +2442,12 @@
   "title": "Evenglow"
  },
  {
+  "bgg": 369897,
+  "slug": "everbloom",
+  "status": "beta",
+  "title": "Everbloom"
+ },
+ {
   "bgg": 363307,
   "slug": "evergreen",
   "status": "public",
@@ -3016,6 +3028,12 @@
   "slug": "gatsby",
   "status": "public",
   "title": "Gatsby"
+ },
+ {
+  "bgg": 457557,
+  "slug": "gaudi",
+  "status": "beta",
+  "title": "Gaud\u00ed"
  },
  {
   "bgg": 140613,
@@ -4890,6 +4908,12 @@
   "title": "Murus Gallicus"
  },
  {
+  "bgg": 410580,
+  "slug": "musterraisethebanners",
+  "status": "beta",
+  "title": "Muster: Raise the Banners"
+ },
+ {
   "bgg": 193551,
   "slug": "mutantcrops",
   "status": "public",
@@ -4966,6 +4990,12 @@
   "slug": "naishi",
   "status": "public",
   "title": "Naishi"
+ },
+ {
+  "bgg": 275215,
+  "slug": "namiji",
+  "status": "beta",
+  "title": "Namiji"
  },
  {
   "bgg": 387388,
@@ -6088,6 +6118,12 @@
   "slug": "rabbitzandrobots",
   "status": "public",
   "title": "RabbitZ & Robots"
+ },
+ {
+  "bgg": 231876,
+  "slug": "raceforthechinesezodiac",
+  "status": "beta",
+  "title": "Race for the Chinese Zodiac"
  },
  {
   "bgg": 28143,
