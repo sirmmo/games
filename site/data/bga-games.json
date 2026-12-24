@@ -576,6 +576,12 @@
   "title": "Bebop"
  },
  {
+  "bgg": 469904,
+  "slug": "beefriendly",
+  "status": "beta",
+  "title": "Bee Friendly"
+ },
+ {
   "bgg": 369880,
   "slug": "beerbread",
   "status": "public",
@@ -2538,6 +2544,12 @@
   "title": "Fai-fo"
  },
  {
+  "bgg": 408545,
+  "slug": "fairy",
+  "status": "beta",
+  "title": "Fairy"
+ },
+ {
   "bgg": 288775,
   "slug": "fairytrails",
   "status": "public",
@@ -2866,6 +2878,12 @@
   "slug": "forsale",
   "status": "public",
   "title": "For Sale"
+ },
+ {
+  "bgg": 435356,
+  "slug": "fortheemperor",
+  "status": "beta",
+  "title": "For the Emperor"
  },
  {
   "bgg": 12131,
@@ -4342,6 +4360,12 @@
   "slug": "livingstone",
   "status": "beta",
   "title": "Livingstone"
+ },
+ {
+  "bgg": 444547,
+  "slug": "llamallama",
+  "status": "beta",
+  "title": "Llama Llama"
  },
  {
   "bgg": 317299,
@@ -7772,7 +7796,7 @@
  {
   "bgg": 438936,
   "slug": "thewhitecastleduel",
-  "status": "beta",
+  "status": "public",
   "title": "The White Castle Duel"
  },
  {
